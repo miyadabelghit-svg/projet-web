@@ -1,0 +1,444 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #faf5ee;
+}
+a{
+    text-decoration:none ;
+}
+#accuiel{
+    position: relative;
+    background-color: black;
+    padding-top: 160px;
+    height: 100vh;
+    border-bottom: 1px solid rgb(209, 152, 66);
+    z-index: 1000;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    z-index: 1000;
+}
+#accuiel .navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    border-bottom: 5px solid rgb(209, 152, 66);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    
+}
+.logo img{
+    width: 300px;
+    padding-left: 50px;
+    margin-top: 2px;
+}
+.logo-title{
+    font-size: 82px;
+    color: rgb(209, 152, 66);
+    margin: 20px 0 0 40px;
+    font-weight: 700;
+}
+.nav-lien{
+    display: flex;
+    align-items: center;
+    margin-right: 200px;  
+    gap: 140px;
+}
+.nav-lien li a{
+    color: white;
+    font-size: 62px;
+    font-weight: 500;
+    position: relative;
+    list-style: none;
+}
+.nav-lien li a:hover{
+    color: rgb(209, 152, 66);
+    
+}
+.content{
+    font-size: 62px;
+    display: flex;
+    height: 87.5vh;
+    background-color: black;
+}
+.text{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    padding: 700px 0 0 400px;
+    
+}
+.text h4{
+    font-size: 90px;
+    padding-bottom: 40px;
+    color: #faf5ee;
+    
+}
+.text h1{
+    padding-bottom: 60px;
+    font-size: 180px;
+    font-weight: 750;
+    color: rgb(209, 152, 66);
+
+}
+.text p{
+    font-size: 70px;
+    padding: 0 230px 60px 0;
+    line-height: 1.6;
+    
+    color: #faf5ee;
+}
+.image{
+    width: 35%;
+    height: 100%;
+    background-color: transparent;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 2% 3% 0 0;
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.text .btn-header{
+    display: flex; 
+    gap: 150px; 
+}
+.text .btn-header .btn{
+    background-color: black;
+    border-radius: 45px ;
+    border: 2px solid rgb(209, 152, 66);
+    color: white;
+    padding: 30px;
+    margin: 8% 70px 20px 1px;
+    transition: 0.3s ease;
+}
+.text .btn:hover{
+    background-color: rgb(56, 55, 54);
+    transform: translateY(-15px);
+}
+.text .btn-header .btn1{
+    background-color: rgb(209, 152, 66);
+    border-radius: 45px;
+    color: white;
+    padding: 30px;
+    margin: 8% 70px 20px 1px;
+    align-self: flex-start;
+    border: none;
+    align-self: flex-start;
+    transition: 0.3s ease;
+}
+.text .btn-header .btn1:hover{
+    background-color: rgb(216, 175, 115);
+    transform: translateY(-15px);
+}
+
+/*menu*/
+#menu{
+    width: 100%;
+    padding: 100px 80px;
+    background-color: black;
+    color: #faf5ee;
+    border-bottom: 3px solid rgb(209, 152, 66);
+}
+#menu .container h1{
+    text-align: center;
+    font-size: 120px;
+    margin-bottom: 180px;
+    padding: 100px;
+    color: rgb(216, 175, 115);
+}
+#menu .row{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 2rem;
+    gap: 5rem;
+    align-items: center;
+    padding: 50px;
+
+}
+#menu .row .col .item{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    
+    
+}
+#menu .row .col .item img{
+    width: 480px;
+    flex-shrink: 0;
+    transition: 0.3s ease;
+}
+#menu .row .col .item img:hover{
+    transform: translateY(-15px);
+    border: 6px solid rgb(209, 152, 66);
+}
+.details{
+    flex: 1;
+}
+.details h3{
+    font-size:  56px;
+    font-weight: 700;
+    color: rgb(209, 152, 66);
+}
+.details p{
+    padding-top: 20px;
+    font-size:  52px;
+    line-height: 1.6;
+}
+.price{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.price .text-primary{
+    font-size: 60px;
+    font-weight: bold;
+    white-space: nowrap;
+    color: rgb(209, 152, 66);
+}
+.price .btn{
+    background-color: black;
+    color: white;
+    font-size: 44px;
+    font-weight: bold;
+    padding: 18px 40px;
+    border-radius: 35px;
+    border: 2px solid rgb(209, 152, 66);
+    transition: 0.3s ease;
+}
+.btn:hover{
+    background-color: rgb(56, 55, 54);
+    transform: translateY(-5px);
+}
+
+/*commande*/
+.commande{
+    width: 100%;
+    padding: 100px 80px;
+    background-color: black;
+    color: #faf5ee;
+    border-bottom: 3px solid rgb(209, 152, 66);
+}
+.commande h1{
+    text-align: center;
+    font-size: 120px;
+    margin-bottom: 180px;
+    padding: 80px;
+    color: rgb(209, 152, 66);
+}
+.commande .content{
+    display: flex;
+    height: 65vh;
+    align-items: center;
+    background-color: black;
+    justify-content: center;
+}
+.commande form{
+   width: 30%;
+   height: 65vh;
+   background: rgba(0, 0, 0, 0.75);
+   padding: 50px 30px 0 ;
+   margin-bottom: 100px;
+   border-radius: 35px;
+   box-shadow: 0 25px 60px rgb(209, 152, 66);
+   border: 0 25px 60px rgba(0, 0, 0, 0.9);
+   transition: 0.3s ease;
+}
+.commande form:hover{
+    transform: translateY(-15px);
+}
+.commande .input p{
+    font-size: 60px;
+    margin-bottom: 10px;
+    color: rgb(216, 175, 115);
+    font-weight: 600;
+}
+.commande .input input{
+    width:100%;
+    height: 110px;
+    border-radius: 35px;
+    border: 2px solid#333;
+    background-color: #111;
+    color: #fff;
+    font-size: 48px;
+    padding: 0 30px;
+    transition: 0.3s;margin-bottom: 5%;
+}
+.commande .input input:focus{
+    outline: none;
+    border-color: rgb(209, 152, 66);
+    box-shadow: 0 0 12px rgba(209, 152, 66, 0.6);
+}
+.commande .input input::placeholder{
+    color: #aaa;
+}
+.btn-form{
+    margin-top: 50px;
+    display: flex;
+    justify-content: flex-end;
+}
+.btn-form button{
+    font-size: 52px;
+    border-radius: 35px;
+    background: black;
+    border: 2px solid rgb(209, 152, 66);
+    color: white;
+    padding: 30px 90px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.content form .btn-form button:hover{
+    transform: translateY(-15px);
+    background-color: rgb(56, 55, 54);
+}
+.content-image{
+    width: 45%;
+    height: 100%;
+    background-color: transparent;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 5%;
+    
+    
+}
+.content-image img{
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+    
+}
+/*footer*/
+#contact{
+    background-color: black;
+    padding-top: 120px;
+    height: 40vh;
+}
+.footer-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    height: 30vh;
+    
+}
+.info-box{
+    flex: 1;
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 170px;
+    min-width: 160px;
+}
+.info-box img{
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+    background-color: black;
+    border-radius: 50%;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+.info-box img:hover{
+    background-color: rgb(56, 55, 54);
+    transform: translateY(-8px);
+    border: 2px solid rgb(209, 152, 66);
+}
+.info-box h3{
+    margin-top: 35px;
+    font-size: 56px;
+    font-weight: 700;
+    color: rgb(209, 152, 66);
+}
+.info-box p{
+    margin-top: 20px;
+    font-size: 48px;
+    color: white;
+}
+.footer-bottom{
+    border-top: 1px solid rgb(209, 152, 66);
+    text-align: center;
+    padding-top: 60px;
+    height: 3vh;
+}
+.footer-bottom p{
+    font-size: 64px;
+    color: #faf5ee;
+}
+
+/*alert*/
+#customAlert {
+  display: none; 
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  color: black;
+  padding: 50px 80px;
+  border-radius: 25px;
+  text-align: center;
+  z-index: 9999;
+  font-size: 60px; 
+  max-width: 90%; 
+  box-shadow: 0 0 20px rgba(209, 152, 66, 0.7);
+}
+#alertMessage {
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+#customAlert button {
+  padding: 30px 80px;
+  font-size: 50px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(209, 152, 66);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+#customAlert button:hover {
+  background-color: rgb(216, 175, 115);transform: translateY(-5px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
